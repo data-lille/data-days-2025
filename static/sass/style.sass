@@ -1590,6 +1590,20 @@ nav
     align-items: center
     flex-direction: row
 
+    .button
+      white-space: nowrap
+
+    // mobile : boutons plus compacts pour que les deux tiennent avec le logo
+    @media (max-width: 768px)
+      .button
+        font-size: 0.8em
+        padding: 0.45em 0.7em
+        margin: 0 0.25em
+      .nav-sponsor .long
+        display: none
+      .menu-toggle
+        margin-left: 0.5em
+
   .logo
     height: 100%
     display: flex
